@@ -64,9 +64,19 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 ### Blockchain & Web3
 
-<div align="center">
+<p align="center">
+  <img src="https://cdn.simpleicons.org/ethereum/C0C0C0" height="42" alt="Ethereum"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/solidity/C0C0C0" height="42" alt="Solidity"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/hyperledger/C0C0C0" height="42" alt="Hyperledger"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/web3dotjs/C0C0C0" height="42" alt="Web3.js"/>
+</p>
 
-<img src="https://skillicons.dev/icons?i=solidity,ethereum&theme=dark" />
+<p align="center">
+  <sub>ETHEREUM · SOLIDITY · ETHERS.JS · HYPERLEDGER FABRIC · WEB3</sub>
+</p>
 
 <br/><br/>
 
@@ -86,17 +96,17 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 ### Robotics & Healthcare Technology
 
-<div align="center">
+<p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Ros_logo.svg" height="42" alt="ROS 2"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/px4/C0C0C0" height="42" alt="PX4"/>
+  &nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/hl7/C0C0C0" height="42" alt="HL7"/>
+</p>
 
-<img src="https://img.shields.io/badge/ROS_2-0B0B0D?style=flat-square&logo=ros&logoColor=C0C0C0" />
-<img src="https://img.shields.io/badge/PX4-0B0B0D?style=flat-square&logo=px4&logoColor=C0C0C0" />
-<img src="https://img.shields.io/badge/Gazebo-0B0B0D?style=flat-square&logoColor=C0C0C0" />
-<img src="https://img.shields.io/badge/HL7_FHIR-0B0B0D?style=flat-square&logoColor=C0C0C0" />
-
-</div>
-
----
-
+<p align="center">
+  <sub>ROS 2 · PX4 · GAZEBO · HL7 FHIR</sub>
+</p>
 
 ---
 
