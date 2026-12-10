@@ -38,7 +38,7 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 ## TECHNOLOGY ECOSYSTEM
 
-### Languages & Core Engineering
+
 
 <div align="center">
 
@@ -46,7 +46,6 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 </div>
 
-### Frameworks & Development
 
 <div align="center">
 
@@ -54,15 +53,12 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 </div>
 
-### Artificial Intelligence & Data Science
 
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
 
 </div>
-
-### Blockchain & Web3
 
 <p align="center">
   <img height="42" src="https://cdn.simpleicons.org/ethereum/C0C0C0" alt="Ethereum"/>
@@ -72,17 +68,11 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
   <img height="42" src="https://cdn.simpleicons.org/ethers/C0C0C0" alt="Ethers.js"/>
 </p>
 
-
-### Infrastructure, Database & DevOps
-
 <div align="center">
 
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,supabase,linux,git,github,githubactions&theme=dark" />
 
 </div>
-
-### Robotics & Healthcare Technology
-
 
 <p align="center">
   <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Ros_logo.svg" height="42" alt="ROS 2"/>
@@ -96,19 +86,7 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 <!-- ================= CONTRIBUTIONS ================= -->
 
-## CONTRIBUTION ACTIVITY
 
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MTaufikIqball00&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=E5E4E2&text_color=A1A1AA&icon_color=C0C0C0&rank_icon=github" />
-
-<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=MTaufikIqball00&hide_border=true&background=0B0B0D&ring=C0C0C0&fire=E5E4E2&currStreakLabel=E5E4E2&sideLabels=A1A1AA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A" />
-
-<br/><br/>
-
-<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MTaufikIqball00&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=E5E4E2&text_color=A1A1AA" />
-
-</div>
 
 **DESIGNED WITH PRECISION · BUILT WITH PURPOSE**
 
