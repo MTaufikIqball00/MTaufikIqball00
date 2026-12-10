@@ -39,44 +39,24 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 ## TECHNOLOGY ECOSYSTEM
 
 
-
-
-<!-- TECHNOLOGY ECOSYSTEM -->
-
-
-<!-- TECHNOLOGY PYRAMID -->
-
 <div align="center">
-
 <!-- LEVEL 1 -->
 <img src="https://skillicons.dev/icons?i=ethereum,solidity&theme=dark" />
-
-<br/><br/>
-
 <!-- LEVEL 2 -->
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
-
-<br/><br/>
-
 <!-- LEVEL 3 -->
 <img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,fastapi,flask&theme=dark" />
-
-<br/><br/>
-
 <!-- LEVEL 4 -->
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,supabase,linux,git,github&theme=dark" />
-
-<br/><br/>
-
 <!-- LEVEL 5 -->
 <img src="https://skillicons.dev/icons?i=rust,go,python,ts,js,java,kotlin,php,html,css&theme=dark" />
 
 </div>
 
 
-
+<br/><br/>
 <!-- ================= CONTRIBUTIONS ================= -->
-
+---
 
 
 **DESIGNED WITH PRECISION · BUILT WITH PURPOSE**
