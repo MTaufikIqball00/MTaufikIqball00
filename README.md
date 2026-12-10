@@ -65,8 +65,6 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 ### Blockchain & Web3
 
 <p align="center">
-   <img src="https://cdn.simpleicons.org/ethereum/C0C0C0" height="42" alt="Ethereum"/>
-  &nbsp;&nbsp;
   <img height="42" src="https://cdn.simpleicons.org/ethereum/C0C0C0" alt="Ethereum"/>
   &nbsp;&nbsp;
   <img height="42" src="https://cdn.simpleicons.org/solidity/C0C0C0" alt="Solidity"/>
