@@ -65,26 +65,17 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 ### Blockchain & Web3
 
 <p align="center">
-  <img src="https://cdn.simpleicons.org/ethereum/C0C0C0" height="42" alt="Ethereum"/>
+  <img height="42" src="https://cdn.simpleicons.org/ethereum/C0C0C0" alt="Ethereum"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/solidity/C0C0C0" height="42" alt="Solidity"/>
+  <img height="42" src="https://cdn.simpleicons.org/solidity/C0C0C0" alt="Solidity"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/hyperledger/C0C0C0" height="42" alt="Hyperledger"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/web3dotjs/C0C0C0" height="42" alt="Web3.js"/>
+  <img height="42" src="https://cdn.simpleicons.org/ethers/C0C0C0" alt="Ethers.js"/>
 </p>
 
 <p align="center">
-  <sub>ETHEREUM · SOLIDITY · ETHERS.JS · HYPERLEDGER FABRIC · WEB3</sub>
+  <img src="https://img.shields.io/badge/Hyperledger_Fabric-18181B?style=flat-square&labelColor=18181B&color=18181B" alt="Hyperledger Fabric"/>
+  <img src="https://img.shields.io/badge/Web3-18181B?style=flat-square&labelColor=18181B&color=18181B" alt="Web3"/>
 </p>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Ethers.js-0B0B0D?style=flat-square&logo=ethereum&logoColor=C0C0C0" />
-<img src="https://img.shields.io/badge/Hyperledger%20Fabric-0B0B0D?style=flat-square&logo=hyperledger&logoColor=C0C0C0" />
-<img src="https://img.shields.io/badge/Web3-0B0B0D?style=flat-square&logo=web3.js&logoColor=C0C0C0" />
-
-</div>
 
 ### Infrastructure, Database & DevOps
 
@@ -96,16 +87,16 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 ### Robotics & Healthcare Technology
 
+
 <p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Ros_logo.svg" height="42" alt="ROS 2"/>
+  <img height="42" src="https://cdn.simpleicons.org/ros/C0C0C0?viewbox=auto" alt="ROS 2"/>
   &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/px4/C0C0C0" height="42" alt="PX4"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/hl7/C0C0C0" height="42" alt="HL7"/>
+  <img height="42" src="https://raw.githubusercontent.com/PX4/PX4-graphics/master/PX4_Favicon_RGB.png" alt="PX4"/>
 </p>
 
 <p align="center">
-  <sub>ROS 2 · PX4 · GAZEBO · HL7 FHIR</sub>
+  <img src="https://img.shields.io/badge/Gazebo-18181B?style=flat-square&labelColor=18181B&color=18181B" alt="Gazebo"/>
+  <img src="https://img.shields.io/badge/HL7_FHIR-18181B?style=flat-square&labelColor=18181B&color=18181B" alt="HL7 FHIR"/>
 </p>
 
 ---
