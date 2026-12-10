@@ -33,13 +33,70 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 <!-- ================= TECH STACK ================= -->
 
-## TECHNOLOGY STACK
+
+<!-- ================= TECHNOLOGY STACK ================= -->
+
+## TECHNOLOGY ECOSYSTEM
+
+### Languages & Core Engineering
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,java,kotlin,js,php,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=rust,go,python,ts,js,java,kotlin,php,html,css&theme=dark" />
 
 </div>
+
+### Frameworks & Development
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,fastapi,axum&theme=dark" />
+
+</div>
+
+### Artificial Intelligence & Data Science
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
+
+</div>
+
+### Blockchain & Web3
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=solidity,ethereum&theme=dark" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/Ethers.js-0B0B0D?style=flat-square&logo=ethereum&logoColor=C0C0C0" />
+<img src="https://img.shields.io/badge/Hyperledger%20Fabric-0B0B0D?style=flat-square&logo=hyperledger&logoColor=C0C0C0" />
+<img src="https://img.shields.io/badge/Web3-0B0B0D?style=flat-square&logo=web3.js&logoColor=C0C0C0" />
+
+</div>
+
+### Infrastructure, Database & DevOps
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,supabase,linux,git,github,githubactions&theme=dark" />
+
+</div>
+
+### Robotics & Healthcare Technology
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/ROS_2-0B0B0D?style=flat-square&logo=ros&logoColor=C0C0C0" />
+<img src="https://img.shields.io/badge/PX4-0B0B0D?style=flat-square&logo=px4&logoColor=C0C0C0" />
+<img src="https://img.shields.io/badge/Gazebo-0B0B0D?style=flat-square&logoColor=C0C0C0" />
+<img src="https://img.shields.io/badge/HL7_FHIR-0B0B0D?style=flat-square&logoColor=C0C0C0" />
+
+</div>
+
+---
+
 
 ---
 
