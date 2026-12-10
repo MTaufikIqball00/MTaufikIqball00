@@ -96,26 +96,6 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 ---
 
-<!-- ================= GITHUB STATS ================= -->
-
-## GITHUB OVERVIEW
-
-
-<div align="center">
-
-<img width="49%" src="https://github-stats-extended.vercel.app/api?username=MTaufikIqball00&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=E5E4E2&text_color=A1A1AA&icon_color=C0C0C0&rank_icon=github" alt="GitHub Statistics" />
-
-<img width="49%" src="https://streak-stats.demolab.com/?user=MTaufikIqball00&theme=dark&hide_border=true&background=0B0B0D&ring=C0C0C0&fire=E5E4E2&currStreakLabel=E5E4E2&sideLabels=A1A1AA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A" alt="GitHub Streak" />
-
-<br/><br/>
-
-<img width="45%" src="https://github-stats-extended.vercel.app/api/top-langs/?username=MTaufikIqball00&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=E5E4E2&text_color=A1A1AA" alt="Top Languages" />
-
-</div>
-
-
----
-
 <!-- ================= CONTRIBUTIONS ================= -->
 
 ## CONTRIBUTION ACTIVITY
