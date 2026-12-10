@@ -100,13 +100,15 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 <div align="center">
 
-<img width="100%" src="https://raw.githubusercontent.com/MTaufikIqball00/MTaufikIqball00/output/pacman-contribution-graph-dark.svg" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=MTaufikIqball00&show_icons=true&hide_border=true&bg_color=0B0B0D&title_color=E5E4E2&text_color=A1A1AA&icon_color=C0C0C0&rank_icon=github" />
+
+<img width="49%" src="https://nirzak-streak-stats.vercel.app/?user=MTaufikIqball00&hide_border=true&background=0B0B0D&ring=C0C0C0&fire=E5E4E2&currStreakLabel=E5E4E2&sideLabels=A1A1AA&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=71717A" />
+
+<br/><br/>
+
+<img width="45%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MTaufikIqball00&layout=compact&hide_border=true&bg_color=0B0B0D&title_color=E5E4E2&text_color=A1A1AA" />
 
 </div>
-
----
-
-<div align="center">
 
 **DESIGNED WITH PRECISION · BUILT WITH PURPOSE**
 
