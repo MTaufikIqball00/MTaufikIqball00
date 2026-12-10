@@ -65,6 +65,8 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 ### Blockchain & Web3
 
 <p align="center">
+   <img src="https://cdn.simpleicons.org/ethereum/C0C0C0" height="42" alt="Ethereum"/>
+  &nbsp;&nbsp;
   <img height="42" src="https://cdn.simpleicons.org/ethereum/C0C0C0" alt="Ethereum"/>
   &nbsp;&nbsp;
   <img height="42" src="https://cdn.simpleicons.org/solidity/C0C0C0" alt="Solidity"/>
@@ -89,6 +91,8 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 
 <p align="center">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Ros_logo.svg" height="42" alt="ROS 2"/>
+  &nbsp;&nbsp;
   <img height="42" src="https://cdn.simpleicons.org/ros/C0C0C0?viewbox=auto" alt="ROS 2"/>
   &nbsp;&nbsp;
   <img height="42" src="https://raw.githubusercontent.com/PX4/PX4-graphics/master/PX4_Favicon_RGB.png" alt="PX4"/>
