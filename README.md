@@ -74,10 +74,6 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
   <img height="42" src="https://cdn.simpleicons.org/ethers/C0C0C0" alt="Ethers.js"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Hyperledger_Fabric-18181B?style=flat-square&labelColor=18181B&color=18181B" alt="Hyperledger Fabric"/>
-  <img src="https://img.shields.io/badge/Web3-18181B?style=flat-square&labelColor=18181B&color=18181B" alt="Web3"/>
-</p>
 
 ### Infrastructure, Database & DevOps
 
@@ -96,11 +92,6 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
   <img height="42" src="https://cdn.simpleicons.org/ros/C0C0C0?viewbox=auto" alt="ROS 2"/>
   &nbsp;&nbsp;
   <img height="42" src="https://raw.githubusercontent.com/PX4/PX4-graphics/master/PX4_Favicon_RGB.png" alt="PX4"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Gazebo-18181B?style=flat-square&labelColor=18181B&color=18181B" alt="Gazebo"/>
-  <img src="https://img.shields.io/badge/HL7_FHIR-18181B?style=flat-square&labelColor=18181B&color=18181B" alt="HL7 FHIR"/>
 </p>
 
 ---
