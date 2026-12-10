@@ -43,37 +43,36 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 <!-- TECHNOLOGY ECOSYSTEM -->
 
+
+<!-- TECHNOLOGY PYRAMID -->
+
 <div align="center">
 
-<!-- TOP LEVEL -->
+<!-- LEVEL 1 -->
 <img src="https://skillicons.dev/icons?i=ethereum,solidity&theme=dark" />
 
 <br/><br/>
 
-<!-- AI & DATA SCIENCE -->
+<!-- LEVEL 2 -->
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
 
 <br/><br/>
 
-<!-- FRAMEWORKS -->
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,fastapi&theme=dark" />
+<!-- LEVEL 3 -->
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,fastapi,flask&theme=dark" />
 
 <br/><br/>
 
-<!-- PROGRAMMING LANGUAGES -->
+<!-- LEVEL 4 -->
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,supabase,linux,git,github&theme=dark" />
+
+<br/><br/>
+
+<!-- LEVEL 5 -->
 <img src="https://skillicons.dev/icons?i=rust,go,python,ts,js,java,kotlin,php,html,css&theme=dark" />
 
-<br/><br/>
-
-<!-- INFRASTRUCTURE -->
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,supabase,linux,git,github,githubactions&theme=dark" />
-
-<br/><br/>
-
-<!-- ROBOTICS -->
-<img src="https://skillicons.dev/icons?i=ros&theme=dark" />
-
 </div>
+
 
 
 <!-- ================= CONTRIBUTIONS ================= -->
