@@ -3,18 +3,14 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0B0B0D&height=190&section=header&text=TAUFIK%20IQBAL&fontSize=52&fontColor=E5E4E2&fontAlignY=42&desc=AI%20ENGINEERING%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=13&descColor=999999&descAlignY=65" />
+<img width="100%" src="https://capsule-render.vercel.app/api?
+type=rect&color=0B0B0D&height=190&section=header&text=TAUFIK%20IQBAL&fontSize=52&fontColor=E5E4E2&fontAlignY=42&desc=AI%20ENGINEERING%20%7C%20PROMPT%20ENGINEERING%20%7C%20DATA%20SCIENCE%20%7C%20SOFTWARE%20DEVELOPMENT&descSize=11&descColor=999999&descAlignY=65" />
+
 
 <br/>
 
 ### Building Intelligence. Engineering Innovation.
 
-*Turning complex ideas into intelligent, practical solutions.*
-
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-0B0B0D?style=flat-square&logo=github&logoColor=E5E4E2)](https://github.com/MTaufikIqball00)
-[![Instagram](https://img.shields.io/badge/Instagram-0B0B0D?style=flat-square&logo=instagram&logoColor=E5E4E2)](https://instagram.com/taufikiqball_)
 [![Profile Views](https://komarev.com/ghpvc/?username=MTaufikIqball00&style=flat-square&color=71717A&label=PROFILE+VIEWS)](https://github.com/MTaufikIqball00)
 
 </div>
