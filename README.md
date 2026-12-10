@@ -40,49 +40,41 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 
 
-<div align="center">
 
-<img src="https://skillicons.dev/icons?i=rust,go,python,ts,js,java,kotlin,php,html,css&theme=dark" />
-
-</div>
-
+<!-- TECHNOLOGY ECOSYSTEM -->
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,fastapi,axum&theme=dark" />
+<!-- TOP LEVEL -->
+<img src="https://skillicons.dev/icons?i=ethereum,solidity&theme=dark" />
 
-</div>
+<br/><br/>
 
-
-<div align="center">
-
+<!-- AI & DATA SCIENCE -->
 <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
 
-</div>
+<br/><br/>
 
-<p align="center">
-  <img height="42" src="https://cdn.simpleicons.org/ethereum/C0C0C0" alt="Ethereum"/>
-  &nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/solidity/C0C0C0" alt="Solidity"/>
-  &nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/ethers/C0C0C0" alt="Ethers.js"/>
-</p>
+<!-- FRAMEWORKS -->
+<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,fastapi&theme=dark" />
 
-<div align="center">
+<br/><br/>
 
+<!-- PROGRAMMING LANGUAGES -->
+<img src="https://skillicons.dev/icons?i=rust,go,python,ts,js,java,kotlin,php,html,css&theme=dark" />
+
+<br/><br/>
+
+<!-- INFRASTRUCTURE -->
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,supabase,linux,git,github,githubactions&theme=dark" />
 
+<br/><br/>
+
+<!-- ROBOTICS -->
+<img src="https://skillicons.dev/icons?i=ros&theme=dark" />
+
 </div>
 
-<p align="center">
-  <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Ros_logo.svg" height="42" alt="ROS 2"/>
-  &nbsp;&nbsp;
-  <img height="42" src="https://cdn.simpleicons.org/ros/C0C0C0?viewbox=auto" alt="ROS 2"/>
-  &nbsp;&nbsp;
-  <img height="42" src="https://raw.githubusercontent.com/PX4/PX4-graphics/master/PX4_Favicon_RGB.png" alt="PX4"/>
-</p>
-
----
 
 <!-- ================= CONTRIBUTIONS ================= -->
 
