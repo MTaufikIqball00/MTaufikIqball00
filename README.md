@@ -89,7 +89,7 @@ I enjoy designing intelligent applications, exploring emerging technologies, and
 
 
 **DESIGNED WITH PRECISION · BUILT WITH PURPOSE**
+<p align="center><sub>© M. TAUFIK IQBAL</sub></p>
 
-<sub>© M. TAUFIK IQBAL</sub>
 
 </div>
