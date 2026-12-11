@@ -32,7 +32,7 @@ I'm a developer passionate about **Artificial Intelligence, Machine Learning, an
 
 I enjoy designing intelligent applications, exploring emerging technologies, and building solutions that combine innovation with practical engineering.
 
----
+
 
 <!-- ================= TECH STACK ================= -->
 
