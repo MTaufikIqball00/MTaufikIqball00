@@ -12,14 +12,6 @@
 />
 
 
-
-
-<br/>
-
-### Building Intelligence. Engineering Innovation.
-
-[![Profile Views](https://komarev.com/ghpvc/?username=MTaufikIqball00&style=flat-square&color=71717A&label=PROFILE+VIEWS)](https://github.com/MTaufikIqball00)
-
 </div>
 
 
@@ -32,38 +24,6 @@ I'm a developer passionate about **Artificial Intelligence, Machine Learning, an
 
 I enjoy designing intelligent applications, exploring emerging technologies, and building solutions that combine innovation with practical engineering.
 
-
-
-<!-- ================= TECH STACK ================= -->
-
-
-<!-- ================= TECHNOLOGY STACK ================= -->
-
-## TECHNOLOGY ECOSYSTEM
-
-
-<div align="center">
-<!-- LEVEL 1 -->
-<img src="https://skillicons.dev/icons?i=ethereum,solidity&theme=dark" />
-<!-- LEVEL 2 -->
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn&theme=dark" />
-<!-- LEVEL 3 -->
-<img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,fastapi,flask&theme=dark" />
-<!-- LEVEL 4 -->
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,postgres,redis,supabase,linux,git,github&theme=dark" />
-<!-- LEVEL 5 -->
-<img src="https://skillicons.dev/icons?i=rust,go,python,ts,js,java,kotlin,php,html,css&theme=dark" />
-
-</div>
-
-
-<br/><br/>
-<!-- ================= CONTRIBUTIONS ================= -->
----
-
-
-**DESIGNED WITH PRECISION · BUILT WITH PURPOSE**
-<p align="center"> <sub>© M. TAUFIK IQBAL</sub> </p>
 
 
 </div>
